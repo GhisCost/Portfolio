@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -27,7 +27,7 @@
             <a
               class="lienaccueil"
               href="#"
-              onclick="loadPage('index.html','right')"
+              onclick="loadPage('index.html', 'right')"
               >Accueil</a
             >
             <h1 class="titrepages">Mes Projets</h1>
@@ -38,8 +38,8 @@
             onclick="loadPage('./assets/contact-portfolio.html', 'up')"
             >Contacts</a
           >
- <nav id="nav-mobile">
-            <div id="ouverture" >
+          <nav id="nav-mobile">
+            <div id="ouverture">
               <img
                 src="../assets/img/menu-4-48.png"
                 alt="trois barre horrizontal orange"
@@ -47,18 +47,22 @@
                 onclick="faireApparaitre()"
               />
             </div>
-            <div  id="menu-nav-mobile" class="apparait">
+            <div id="menu-nav-mobile" class="apparait">
               <div class="ul-nav-mobile">
                 <a
                   class="liennavmobile"
                   href="#"
-                  onclick="loadPage('../assets/informations-portfolio.html', 'down')"
+                  onclick="
+                    loadPage('../assets/informations-portfolio.html', 'down')
+                  "
                   >Informations</a
                 >
                 <a
                   class="liennavmobile"
                   href="#"
-                  onclick="loadPage('../assets/histoire-portfolio.html', 'right')"
+                  onclick="
+                    loadPage('../assets/histoire-portfolio.html', 'right')
+                  "
                   >Histoire</a
                 >
                 <a
@@ -76,12 +80,9 @@
               </div>
             </div>
           </nav>
-
-
         </div>
-       
 
-        <hr class="hrpages">
+        <hr class="hrpages" />
       </header>
       <main>
         <div class="conteneurcarte">
@@ -89,7 +90,8 @@
             href="../projets/projet-dante.html"
             class="carteprojet"
             target="_blank"
-          >
+          > 
+            <h3>"Porte de l'enfer"</h3>
             <figure class="figimgcarte">
               <img
                 src="../projets/assets_projets/img_projets/aperçus_dante.png"
@@ -108,6 +110,7 @@
             class="carteprojet"
             target="_blank"
           >
+            <h3>Les jeux 4x</h3>
             <figure class="figimgcarte">
               <img
                 src="../projets/assets_projets/img_projets/aperçus_4x.png"
@@ -125,7 +128,8 @@
             href="../projets/projet-voiture.html"
             class="carteprojet"
             target="_blank"
-          >
+          > 
+            <h3>Marque de voiture de légende</h3>
             <figure class="figimgcarte">
               <img
                 src="../projets/assets_projets/img_projets/aperçus_voiture.png"
@@ -143,7 +147,8 @@
             href="../projets/projet-robes.html"
             class="carteprojet"
             target="_blank"
-          >
+          > 
+            <h3>Les Robes de Cassandra</h3>
             <figure class="figimgcarte">
               <img
                 src="../projets/assets_projets/img_projets/aperçus_robes.png"
@@ -161,7 +166,8 @@
             href="../projets/projet-septime.html"
             class="carteprojet"
             target="_blank"
-          >
+          > 
+            <h3>"Le Bilan"</h3>
             <figure class="figimgcarte">
               <img
                 src="../projets/assets_projets/img_projets/aperçus_septime.png"
@@ -180,7 +186,8 @@
             href="../projets/projet-dino.html"
             class="carteprojet"
             target="_blank"
-          >
+          > 
+            <h3>Exposition Jurassic World</h3>
             <figure class="figimgcarte">
               <img
                 src="../projets/assets_projets/img_projets/aperçus_dino.png"
@@ -198,7 +205,8 @@
             href="../projets/projet-fiasco.html"
             class="carteprojet"
             target="_blank"
-          >
+          > 
+            <h3>"Fiasco"</h3>
             <figure class="figimgcarte">
               <img
                 src="../projets/assets_projets/img_projets/aperçus_fiasco.png"
@@ -216,7 +224,8 @@
             href="../projets/projet-chocolat-stands.html"
             class="carteprojet"
             target="_blank"
-          >
+          > 
+            <h3>Salon du chocolat de Svalbard</h3>
             <figure class="figimgcarte">
               <img
                 src="../projets/assets_projets/img_projets/aperçus_chocolat.png"
@@ -235,6 +244,7 @@
             class="carteprojet"
             target="_blank"
           >
+            <h3>To do list</h3>
             <figure class="figimgcarte">
               <img
                 src="../projets/assets_projets/img_projets/aperçus_listedetache.png"
@@ -242,7 +252,8 @@
               />
               <figcaption class="captioncarte">
                 <p class="ptextcarte">
-                  Première création avec du Javascript, liste de tâches simples. Responsive
+                  Première création avec du Javascript, liste de tâches simples.
+                  Responsive
                 </p>
               </figcaption>
             </figure>
@@ -251,7 +262,8 @@
             href="../projets/questionnaire-portfolio.html"
             class="carteprojet"
             target="_blank"
-          >
+          > 
+            <h3>QCM en javascrip</h3>
             <figure class="figimgcarte">
               <img
                 src="../projets/assets_projets/img_projets/aperçus_qcm.png"
@@ -259,7 +271,8 @@
               />
               <figcaption class="captioncarte">
                 <p class="ptextcarte">
-                  Création en collaboration avec un collègue simplement pour le plaisir, QCM simple.
+                  Création en collaboration avec un collègue simplement pour le
+                  plaisir, QCM simple.
                 </p>
               </figcaption>
             </figure>
@@ -285,7 +298,8 @@
               target="_blank"
             >
               Bonheur Royale.</a
-            > Les icones viennent de
+            >
+            Les icones viennent de
             <a href="https://fontawesome.com/" target="_blank"> Fontawesome</a>
             et les curseurs de
             <a href="https://www.iconsdb.com/" target="_blank"> Iconsdb</a>.

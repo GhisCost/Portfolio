@@ -2,6 +2,7 @@
 
 @import url("https://fonts.googleapis.com/css2?family=Lobster&display=swap");
 
+@import "tailwindcss";
 *,
 *::after,
 *::before {
@@ -37,7 +38,8 @@ a {
   color: #f0fff5;
   padding: 10px;
   background-color: #28a736;
-  mask: radial-gradient(50px at 0 0, #0000 98%, #000) 0/51% 100% no-repeat,
+  mask:
+    radial-gradient(50px at 0 0, #0000 98%, #000) 0/51% 100% no-repeat,
     radial-gradient(45px at 100% 100%, #0000 98%, #000) 100%/51% 100% no-repeat;
   font-weight: 400;
 }
@@ -141,7 +143,8 @@ footer {
 .sectionpage {
   width: 50%;
   margin: auto;
-  margin-top: 15px;
+  margin-top: 25px;
+  margin-bottom: 25px;
 }
 .sectionpage iframe {
   margin-bottom: 15px;
@@ -297,8 +300,10 @@ footer {
   text-decoration: none;
   text-align: center;
   color: #28a736;
+  border-radius: 5px;
   box-shadow: 0 3px 6px rgb(243, 158, 22);
   margin: 15px;
+  padding:0.5em
 }
 
 .carteprojet:hover {
@@ -312,6 +317,10 @@ footer {
   flex-wrap: wrap;
   margin-top: 50px;
   justify-content: space-around;
+}
+
+.conteneurcarte h3 {
+  padding: 0.2em;
 }
 
 .carteprojet img {
@@ -385,7 +394,7 @@ footer {
   font-size: 40px;
 }
 
-#textcomp {
+.textcomp {
   display: flex;
   justify-content: space-around;
   align-items: center;
@@ -395,7 +404,7 @@ footer {
   margin: auto;
 }
 
-#textcomp p {
+.textcomp p {
   color: #f39e16;
   font-size: 20px;
 }
@@ -503,6 +512,70 @@ footer {
   height: 300px;
 }
 
+/* Form contact */
+
+#formulaire-contact {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.9rem;
+}
+
+.champcontact {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.champcontact label {
+  width: 90%;
+  text-align: left;
+  color: #f39e16;
+  margin-bottom: 0.3rem;
+  font-size: 1.1em;
+}
+
+.champcontact input,
+.champcontact textarea {
+  width: 90%;
+  padding: 0.5rem 0.75rem;
+  font: inherit;
+  color: inherit;
+  border-radius: 10px;
+  border: #28a736 2px solid;
+}
+
+.champcontact textarea {
+  resize: none;
+  min-height: 9rem;
+}
+
+.champcontact input:focus,
+.champcontact textarea:focus {
+  outline: 2px solid #0a250d;
+}
+
+#boutonenvoi {
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: url(../img/one-finger-16-vert.png), pointer;
+  margin: 0.5em;
+}
+
+#boutonenvoi:disabled {
+  opacity: 0.5;
+  cursor: wait;
+}
+
+#messageconfirmation {
+  width: 90%;
+  color: rgb(243, 158, 22);
+  text-align: center;
+}
+
 /* Css transition */
 #corpsAc,
 .page-transition {
@@ -521,7 +594,9 @@ footer {
   z-index: 10;
   transform: translate(0, 0);
   opacity: 0;
-  transition: transform 0.7s ease, opacity 0.7s ease;
+  transition:
+    transform 0.7s ease,
+    opacity 0.7s ease;
 }
 
 .page-transition.show {
@@ -685,7 +760,7 @@ footer {
     flex-shrink: 1.7;
   }
 
-  #textcomp {
+  .textcomp {
     width: 90%;
   }
 
@@ -748,7 +823,7 @@ footer {
     font-size: 26px;
   }
 
-  #textcomp p {
+  .textcomp p {
     font-size: 16px;
   }
 
